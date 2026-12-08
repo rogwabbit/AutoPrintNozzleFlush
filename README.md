@@ -29,3 +29,9 @@ This can help prevent clogs and maintain print quality during long print jobs.
 8. You can Print Now to test it.
 9. At the bottom you set the Windows Scheduler settings to run it on a schedule.
 
+## Automating
+You can RUN the application from the command line with the following parameters:
+``` AutoPrintNozzleFlush.exe  -settings="C:\PATH_TO_Settings\NozzleFlush.apnf"
+```
+
+This will print the file specified in the settings file, with all of the printer specific settings you need for your printer.
