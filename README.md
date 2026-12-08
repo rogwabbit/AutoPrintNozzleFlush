@@ -7,7 +7,8 @@ Ink Jet printer at specified intervals.
 This can help prevent clogs and maintain print quality during long print jobs.
 
 ## Features
-- Automatically flushes the nozzle of your Ink Jet printer at user-defined intervals.
+- Automatically flushes the nozzle of your Ink Jet printer by printing color patterns or pictures at user-defined intervals.
+- (The more often you print the less likely the nozzle will clog for ink jet printers)
 - Simple and easy-to-use interface.
 - Supports any Ink Jet printer with windows drivers installed.
 - Customizable flush intervals to suit your printing needs.
