@@ -14,7 +14,7 @@ This can help prevent clogs and maintain print quality during long print jobs.
 - Lightweight and efficient, running in the background without interfering with other tasks.
 - Open-source and free to use.
 ## Installation
-- Download the latest release from the [releases page]
+- Download the latest release from the [releases page](https://github.com/rogwabbit/AutoPrintNozzleFlush/releases)
 
 ![View Of Application](https://github.com/rogwabbit/AutoPrintNozzleFlush/blob/master/Resources/Screenshot.png)
 
