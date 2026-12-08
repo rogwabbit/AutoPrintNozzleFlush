@@ -13,6 +13,10 @@ This can help prevent clogs and maintain print quality during long print jobs.
 - Customizable flush intervals to suit your printing needs.
 - Lightweight and efficient, running in the background without interfering with other tasks.
 - Open-source and free to use.
+- It can be used to print any picture or .PDF file on any schedule you want.
+- It retains printer driver specific settings for wach printer like paper type, paper tray, quality, and any other settings you need.
+- You can create settings for each seperate printer you own and save those settings.
+
 ## Installation
 - Download the latest release from the [releases page](https://github.com/rogwabbit/AutoPrintNozzleFlush/releases)
 
