@@ -31,7 +31,8 @@ This can help prevent clogs and maintain print quality during long print jobs.
 
 ## Automating
 You can RUN the application from the command line with the following parameters:
-``` AutoPrintNozzleFlush.exe  -settings="C:\PATH_TO_Settings\NozzleFlush.apnf"
+```console 
+AutoPrintNozzleFlush.exe  -settings="C:\PATH_TO_Settings\NozzleFlush.apnf"
 ```
 
 This will print the file specified in the settings file, with all of the printer specific settings you need for your printer.
